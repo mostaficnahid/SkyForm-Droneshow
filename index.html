@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080b12">
+    <meta name="description" content="Turn an image into a cinematic virtual drone show. Create a formation, shape the finale, and preview your idea right in your browser.">
+    <meta property="og:title" content="Skyform — Make the night come alive">
+    <meta property="og:description" content="Turn an image into a cinematic virtual drone show, right in your browser.">
+    <title>Skyform — Make the night come alive</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="top" id="top">
+        <a class="brand" href="#" aria-label="Skyform Studio home">
+          <span class="mark" aria-hidden="true">✳</span>
+          <span class="brand-copy"><b>SKYFORM</b><small>DRONE SHOW STUDIO</small></span>
+        </a>
+        <nav class="top-nav" aria-label="Main navigation">
+          <a href="#experience">Experience</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#studio">Studio</a>
+        </nav>
+        <div class="topright">
+          <span class="live"><i aria-hidden="true"></i><span id="renderer">DRONE SIMULATION</span></span>
+          <button id="fullscreen" class="button quiet" type="button" title="Toggle fullscreen">⛶ <span>Fullscreen</span></button>
+        </div>
+      </header>
+
+      <section class="intro hero" id="experience" aria-labelledby="page-title">
+        <div class="hero-copy" data-reveal>
+          <div class="eyebrow"><span class="eyebrow-line"></span> A NEW WAY TO SEE YOUR IDEAS</div>
+          <h1 id="page-title">Make the night <em>come alive.</em></h1>
+          <p>One image. Thousands of lights. Your imagination, written across the sky.</p>
+          <div class="hero-actions">
+            <a class="button primary hero-primary" href="#studio">Create your show <span aria-hidden="true">↗</span></a>
+            <a class="hero-secondary" href="#how-it-works">Explore the experience <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-proof" aria-label="Product highlights">
+            <div><b>24K</b><span>virtual drones</span></div>
+            <i aria-hidden="true"></i>
+            <div><b>38 sec</b><span>cinematic show</span></div>
+            <i aria-hidden="true"></i>
+            <div><b>100%</b><span>on your device</span></div>
+          </div>
+        </div>
+        <div class="hero-art" data-reveal aria-hidden="true">
+          <div class="art-topline"><span class="art-live"><i></i> FORMATION / LIVE</span><span>SF—001</span></div>
+          <div class="orbit-scene">
+            <span class="orbit-ring orbit-ring-one"><i></i></span>
+            <span class="orbit-ring orbit-ring-two"><i></i></span>
+            <span class="orbit-ring orbit-ring-three"></span>
+            <span class="constellation"></span>
+            <span class="formation-core"><i></i></span>
+            <span class="scene-axis scene-axis-one"></span>
+            <span class="scene-axis scene-axis-two"></span>
+          </div>
+          <div class="art-caption"><span>AN IDEA, IN FLIGHT</span><span class="caption-line"></span><span>00:24 / REVEAL</span></div>
+          <div class="art-coordinate">34° 03' 08.4" N<br>118° 14' 37.2" W</div>
+        </div>
+        <a class="scroll-cue" href="#how-it-works"><span></span> SCROLL TO EXPLORE</a>
+      </section>
+
+      <section class="experience-section" id="how-it-works" aria-labelledby="experience-title">
+        <div class="section-intro" data-reveal>
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> FROM IMAGE TO ILLUMINATION</div>
+            <h2 id="experience-title">A little magic.<br><em>A lot of possibility.</em></h2>
+          </div>
+          <p>Design the moment, then watch it take shape in a living sky.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card" data-reveal>
+            <span class="feature-number">01 / IMPORT</span>
+            <div class="feature-glyph glyph-image" aria-hidden="true"><span></span></div>
+            <h3>Start with a picture</h3>
+            <p>Bring a photo or artwork. Skyform samples its colors to build your own light formation.</p>
+            <span class="feature-link">YOUR IMAGE, ON DEVICE <i aria-hidden="true">↗</i></span>
+          </article>
+          <article class="feature-card" data-reveal>
+            <span class="feature-number">02 / CHOREOGRAPH</span>
+            <div class="feature-glyph glyph-orbit" aria-hidden="true"><span></span></div>
+            <h3>Watch it take flight</h3>
+            <p>Follow a cinematic journey through takeoff, waves, orbit, transformation, and reveal.</p>
+            <span class="feature-link">SIX ACTS, ONE SHOW <i aria-hidden="true">↗</i></span>
+          </article>
+          <article class="feature-card" data-reveal>
+            <span class="feature-number">03 / MAKE IT YOURS</span>
+            <div class="feature-glyph glyph-tune" aria-hidden="true"><span></span></div>
+            <h3>Tune every detail</h3>
+            <p>Set the pace, shape the glow, orbit the view, and choose how the finale lands.</p>
+            <span class="feature-link">YOUR SHOW, YOUR WAY <i aria-hidden="true">↗</i></span>
+          </article>
+        </div>
+        <div class="privacy-ribbon" data-reveal><span aria-hidden="true">⌑</span> Private by design <i></i> Your image is processed locally and never sent to a server.</div>
+      </section>
+
+      <section class="studio-section" id="studio" aria-labelledby="studio-title">
+        <div class="studio-heading" data-reveal>
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> YOUR CREATIVE CONTROL ROOM</div>
+            <h2 id="studio-title">Bring your idea <em>to life.</em></h2>
+            <p>Upload an image, shape the show, and preview every moment. No sign-up. No server. Just you and the sky.</p>
+          </div>
+          <a class="studio-back" href="#top">BACK TO TOP <span aria-hidden="true">↑</span></a>
+        </div>
+
+      <div class="workspace">
+        <section class="viewer" id="viewer" aria-label="Interactive 3D drone show">
+          <div class="sky" id="sky" aria-hidden="true"></div>
+          <div class="horizon" aria-hidden="true"></div>
+          <canvas id="gl" aria-label="Animated drone formation. Drag to orbit and scroll to zoom." role="img"></canvas>
+          <div class="hud" aria-live="off">
+            <div class="hud-status"><span class="rec-dot" aria-hidden="true"></span><span id="phase">01 / LAUNCH</span></div>
+            <div class="hudright"><span id="fps">— FPS</span><span class="hud-divider" aria-hidden="true"></span><span id="hudcount">24,000 DRONES</span></div>
+          </div>
+          <span class="cross left" aria-hidden="true">+</span><span class="cross right" aria-hidden="true">+</span>
+          <div class="viewfoot">
+            <span class="orbit-hint"><span class="mouse-icon" aria-hidden="true"></span> DRAG TO ORBIT <span class="hint-separator">·</span> SCROLL TO ZOOM</span>
+            <button id="resetCamera" class="mini" type="button">◎ <span>Reset camera</span></button>
+          </div>
+          <div id="error" class="error" hidden role="alert"></div>
+          <div id="toast" class="toast" hidden role="status"></div>
+        </section>
+
+        <aside class="panel" aria-labelledby="settings-title">
+          <div class="panelhead"><span class="eyebrow">CONTROL ROOM</span><span class="tag"><i aria-hidden="true"></i> LOCAL</span></div>
+          <div class="panel-title"><h2 id="settings-title">Show settings</h2><p>Make this show yours.</p></div>
+
+          <section class="setting-section upload-section" aria-label="Show artwork">
+            <div class="section-label"><span>01</span> SHOW ARTWORK</div>
+            <div class="upload" id="drop">
+              <input id="file" type="file" accept="image/*" hidden>
+              <button id="upload" class="uploadbtn" type="button" aria-controls="file">
+                <span class="uploadicon" aria-hidden="true">↑</span>
+                <span class="upload-copy"><b>Upload your image</b><small>Browse files or drop an image</small></span>
+                <span class="upload-arrow" aria-hidden="true">↗</span>
+              </button>
+              <div class="preview">
+                <img id="preview" alt="Current show artwork preview" width="160" height="90">
+                <div class="preview-copy"><b id="filename">Aurora / demo artwork</b><small id="dimensions">Built-in sample</small></div>
+                <span class="preview-check" aria-hidden="true">✓</span>
+              </div>
+              <button class="textbutton" id="demo" type="button">Restore demo artwork <span aria-hidden="true">↗</span></button>
+            </div>
+          </section>
+
+          <section class="setting-section detail-section" aria-label="Show detail">
+            <div class="section-label"><span>02</span> SHOW DETAIL</div>
+            <div class="control">
+              <label for="count">Drone density <output id="countValue" for="count">24,000</output></label>
+              <select id="count">
+                <option value="5000">5,000 · low</option>
+                <option value="12000">12,000 · balanced</option>
+                <option value="24000" selected>24,000 · high</option>
+                <option value="50000">50,000 · ultra</option>
+                <option value="100000">100,000 · maximum</option>
+              </select>
+              <small>More drones reveal finer image details.</small>
+            </div>
+          </section>
+
+          <section class="setting-section playback-section" aria-label="Playback and effects">
+            <div class="section-label"><span>03</span> PLAYBACK &amp; EFFECTS</div>
+            <div class="control">
+              <label for="speed">Playback speed <output id="speedValue" for="speed">1.0×</output></label>
+              <input id="speed" type="range" min="0.25" max="2" step="0.25" value="1">
+            </div>
+            <div class="control">
+              <label for="glow">Drone glow <output id="glowValue" for="glow">55%</output></label>
+              <input id="glow" type="range" min="0" max="100" value="55">
+            </div>
+            <div class="toggles">
+              <label><input id="autoCamera" type="checkbox" checked><span class="toggle-copy"><b>Cinematic camera</b><small>Automated camera movement</small></span></label>
+              <label><input id="fireworks" type="checkbox" checked><span class="toggle-copy"><b>Finale fireworks</b><small>Add a little extra sparkle</small></span></label>
+              <label><input id="sound" type="checkbox"><span class="toggle-copy"><b>Ambient sound</b><small>Soft synthesized soundtrack</small></span></label>
+              <label><input id="loop" type="checkbox"><span class="toggle-copy"><b>Loop show</b><small>Replay when the finale ends</small></span></label>
+            </div>
+          </section>
+
+          <div class="panel-action">
+            <button id="reveal" class="button primary" type="button"><span aria-hidden="true">✦</span> Jump to image reveal <span class="action-arrow" aria-hidden="true">↗</span></button>
+            <p class="privacy"><span aria-hidden="true">⌑</span> Your image stays on this device.</p>
+          </div>
+        </aside>
+
+        <section class="transport" aria-label="Show playback controls">
+          <div class="transport-top">
+            <div class="playgroup">
+              <button id="play" class="play" type="button" aria-label="Pause show">Ⅱ</button>
+              <button id="restart" class="button quiet replay" type="button" aria-label="Restart show">↻ <span>Replay</span></button>
+              <span class="transport-divider" aria-hidden="true"></span>
+              <span id="clock">00:00 <span>/ 00:38</span></span>
+            </div>
+            <span class="now-playing"><span class="now-dot" aria-hidden="true"></span><span id="stageName">Takeoff</span></span>
+          </div>
+          <input id="seek" aria-label="Show timeline" type="range" min="0" max="38" step="0.01" value="0">
+          <nav class="chapters" aria-label="Show chapters">
+            <button type="button" data-time="0" aria-current="step"><span>01</span> Takeoff</button>
+            <button type="button" data-time="6"><span>02</span> Wave</button>
+            <button type="button" data-time="12"><span>03</span> Orbit</button>
+            <button type="button" data-time="18"><span>04</span> Transform</button>
+            <button type="button" data-time="24"><span>05</span> Reveal</button>
+            <button type="button" data-time="32"><span>06</span> Finale</button>
+          </nav>
+        </section>
+      </div>
+      </section>
+
+      <section class="closing-cta" aria-label="Start designing" data-reveal>
+        <div><span class="eyebrow">THE SKY IS STILL YOURS</span><h2>Ready to make a little wonder?</h2></div>
+        <a class="button primary" href="#studio">Open the studio <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <footer><a class="footer-brand" href="#top">SKYFORM <i>/</i> A VIRTUAL LIGHT SHOW</a><span><span class="footer-lock" aria-hidden="true">⌑</span> Designed for the browser <i>·</i> No account required</span></footer>
+    </main>
+  </body>
+</html>
